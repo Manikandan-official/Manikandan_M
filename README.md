@@ -312,18 +312,17 @@ Features:
 
 ---
 
-# 📈 GitHub Statistics
+# 📊 GitHub Statistics
 
 <div align="center">
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&theme=tokyonight\&show_icons=true)
+![](https://github-readme-stats.vercel.app/api?username=Manikandan-official&theme=tokyonight&show_icons=true)
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight)
+![](https://github-readme-streak-stats.herokuapp.com/?user=Manikandan-official&theme=tokyonight)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Manikandan-official&layout=compact&theme=tokyonight)
 
 </div>
-
 ---
 
 # 🌐 Connect With Me
@@ -334,7 +333,7 @@ https://www.linkedin.com/in/manikandanofficialworkspace/
 
 ### GitHub
 
-Add Your GitHub URL
+https://github.com/Manikandan-official
 
 ### Email
 
